@@ -1,7 +1,9 @@
 # Teste local (porta padrão da API). Em produção: docker/compose/brazil-api.
+name: brazil-api-local
 services:
   api:
     build: .
+    image: brazil-api:local
     container_name: brazil-api-local
     ports:
       - "127.0.0.1:5555:5555"
